@@ -12,6 +12,7 @@ Note: Everything should be built for 32 bit.
 1. pip install bottle # bottle is the webserver
 2. pip install cherry # cherry py is the muti threaded add on for bottle
 3. pip install numpy # this is used to calculate the automatic align to center...
+4. win32 ui, it can be found at http://sourceforge.net/projects/pywin32/.  This is used to see if meshmixer is actually open.
 
 
 ## Building into executable 
