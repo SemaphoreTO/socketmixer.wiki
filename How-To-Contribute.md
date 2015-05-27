@@ -17,3 +17,4 @@ Note: Everything should be built for 32 bit.
 ## Building into executable 
 1. pip install pyinstaller
 2. pyinstaller build.spec
+3. You will need to copy over the extensions folder to {$projectfolder}/dist/extensions, this wasn't packaged in because the packager was trying to link dependencies of the code in this file, which is injected runtime in our case.  Also, the additional .exe at  {$projectfolder}/dist is just a dummy .exe, still haven't figured out how to get rid of it.
