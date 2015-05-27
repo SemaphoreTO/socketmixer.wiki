@@ -6,3 +6,5 @@
 
 ### Running with python environment
 ***
+
+python SocketmixerStart.py
